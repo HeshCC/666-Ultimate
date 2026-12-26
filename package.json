@@ -1,0 +1,26 @@
+{
+  "name": "666-ultimate",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HeshCC/666-Ultimate.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/HeshCC/666-Ultimate/issues"
+  },
+  "homepage": "https://github.com/HeshCC/666-Ultimate#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "ws": "^8.23.4"
+  }
+}
